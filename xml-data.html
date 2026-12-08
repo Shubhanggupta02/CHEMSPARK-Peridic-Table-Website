@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ChemSpark - XML Data</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-blue">
+  <header>
+    <div class="header-inner">
+      <h2>ChemSpark</h2>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="xml-data.html" class="active">XML Data</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </nav>
+      <a class="quiz-cta" href="quiz.html">Take Quiz</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner">
+      <div>
+        <h1>XML Structured Data &amp; Well-Formed Check</h1>
+        <p>Demonstrating well-formed XML parsing using JavaScript DOMParser on elements.xml.</p>
+      </div>
+    </section>
+
+    <section class="box">
+      <h3>Parsed XML Elements Table</h3>
+      <p id="xmlMsg" style="font-weight: bold; color: #047857; margin: 8px 0;">Loading XML...</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Atomic No.</th>
+            <th>Symbol</th>
+            <th>Name</th>
+            <th>Atomic Mass</th>
+            <th>Category</th>
+          </tr>
+        </thead>
+        <tbody id="xmlBody"></tbody>
+      </table>
+    </section>
+
+    <section class="box">
+      <h3>Test Well-Formed XML Structure</h3>
+      <textarea id="xmlCheckArea" rows="7" style="width:100%; margin-top:10px; font-family:monospace;">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;periodic_table&gt;
+  &lt;element atomicNumber="6" symbol="C"&gt;
+    &lt;name&gt;Carbon&lt;/name&gt;
+    &lt;atomic_mass&gt;12.011&lt;/atomic_mass&gt;
+  &lt;/element&gt;
+&lt;/periodic_table&gt;</textarea>
+      <br><br>
+      <button type="button" onclick="checkXmlBox()">Check XML</button>
+      <p id="xmlCheckResult" style="margin-top:10px; font-weight:bold;"></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <p><strong>ChemSpark — Chemistry Periodic Table Learning Website</strong></p>
+        <p>Shubhang Gupta · Enrollment No: BTTC26O1125 · Topic No: 45</p>
+        <p>Web Technology Lab (34261107) · MITS Gwalior (M.P.)</p>
+      </div>
+      <div>
+        <p><strong>Contact Us for Help</strong></p>
+        <ul>
+          <li><strong>Project &amp; Submission Help:</strong> shubhanggupta82@gmail.com</li>
+          <li><strong>Chemistry &amp; Quiz Doubts:</strong> chemhelp@chemspark.edu.in</li>
+          <li><strong>Technical &amp; XML Support:</strong> support@chemspark.edu.in</li>
+          <li><strong>Lab Helpdesk:</strong> Centre For CST, MITS Gwalior · Mon–Fri, 10:00 AM – 5:00 PM</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

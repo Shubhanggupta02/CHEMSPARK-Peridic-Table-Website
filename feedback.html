@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ChemSpark - Feedback Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-blue">
+  <header>
+    <div class="header-inner">
+      <h2>ChemSpark</h2>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="xml-data.html">XML Data</a></li>
+          <li><a href="feedback.html" class="active">Feedback</a></li>
+        </ul>
+      </nav>
+      <a class="quiz-cta" href="quiz.html">Take Quiz</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner">
+      <div>
+        <h1>Student Feedback &amp; Study Log</h1>
+        <p>Submit element study notes with JavaScript form validation and DOM table updates.</p>
+      </div>
+    </section>
+
+    <section class="box">
+      <h3>Add Element Observation</h3>
+      <br>
+      <form id="feedbackForm" onsubmit="submitFeedback(event)">
+        <div class="controls">
+          <div style="flex:1; min-width:240px;">
+            <label for="sname"><strong>Student Name:</strong></label><br>
+            <input type="text" id="sname" placeholder="Enter your name" style="width:100%;">
+            <div id="errName" class="error"></div>
+          </div>
+          <div style="flex:1; min-width:240px;">
+            <label for="senroll"><strong>Enrollment Number:</strong></label><br>
+            <input type="text" id="senroll" placeholder="e.g. BTTC26O1125" style="width:100%;">
+            <div id="errRoll" class="error"></div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div style="flex:1; min-width:240px;">
+            <label for="semail"><strong>Email Address:</strong></label><br>
+            <input type="email" id="semail" placeholder="Enter your email" style="width:100%;">
+            <div id="errEmail" class="error"></div>
+          </div>
+          <div style="flex:1; min-width:240px;">
+            <label for="selement"><strong>Element Studied:</strong></label><br>
+            <select id="selement" style="width:100%;">
+              <option value="Carbon (C)">Carbon (C)</option>
+              <option value="Hydrogen (H)">Hydrogen (H)</option>
+              <option value="Sodium (Na)">Sodium (Na)</option>
+              <option value="Oxygen (O)">Oxygen (O)</option>
+              <option value="Iron (Fe)">Iron (Fe)</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="snote"><strong>Observation Note:</strong></label><br>
+        <textarea id="snote" rows="3" placeholder="Write a short note about this element..." style="width:100%;"></textarea>
+        <div id="errNote" class="error"></div>
+        <br>
+
+        <button type="submit">Validate &amp; Submit</button>
+      </form>
+      <p id="formMsg" style="color: #047857; font-weight: bold; margin-top: 10px;"></p>
+    </section>
+
+    <section class="box">
+      <h3>Recorded Observations</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Student</th>
+            <th>Enrollment No.</th>
+            <th>Element</th>
+            <th>Observation Note</th>
+          </tr>
+        </thead>
+        <tbody id="noteTable">
+          <tr>
+            <td>Shubhang Gupta</td>
+            <td>BTTC26O1125</td>
+            <td>Sodium (Na)</td>
+            <td>Sodium is a Group 1 alkali metal with 1 valence electron.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <p><strong>ChemSpark — Chemistry Periodic Table Learning Website</strong></p>
+        <p>Shubhang Gupta · Enrollment No: BTTC26O1125 · Topic No: 45</p>
+        <p>Web Technology Lab (34261107) · MITS Gwalior (M.P.)</p>
+      </div>
+      <div>
+        <p><strong>Contact Us for Help</strong></p>
+        <ul>
+          <li><strong>Project &amp; Submission Help:</strong> shubhanggupta82@gmail.com</li>
+          <li><strong>Chemistry &amp; Quiz Doubts:</strong> chemhelp@chemspark.edu.in</li>
+          <li><strong>Technical &amp; XML Support:</strong> support@chemspark.edu.in</li>
+          <li><strong>Lab Helpdesk:</strong> Centre For CST, MITS Gwalior · Mon–Fri, 10:00 AM – 5:00 PM</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

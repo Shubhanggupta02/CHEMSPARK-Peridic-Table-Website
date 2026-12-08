@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ChemSpark - Properties</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-blue">
+  <header>
+    <div class="header-inner">
+      <h2>ChemSpark</h2>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="properties.html" class="active">Properties</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="xml-data.html">XML Data</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </nav>
+      <a class="quiz-cta" href="quiz.html">Take Quiz</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner">
+      <div>
+        <h1>Element Properties &amp; Comparison</h1>
+        <p>Compare two elements side by side and browse all 118 elements.</p>
+      </div>
+    </section>
+
+    <section class="box">
+      <h3>Compare Two Elements</h3>
+      <div class="controls" style="margin-top:10px;">
+        <label for="cmpA"><strong>First Element:</strong></label>
+        <select id="cmpA"></select>
+        <label for="cmpB"><strong>Second Element:</strong></label>
+        <select id="cmpB"></select>
+      </div>
+      <table>
+        <thead>
+          <tr><th>Property</th><th>First Element</th><th>Second Element</th></tr>
+        </thead>
+        <tbody id="compareBody"></tbody>
+      </table>
+    </section>
+
+    <section class="box">
+      <div class="controls">
+        <h3>Periodic Elements Data Table (118)</h3>
+        <input type="text" id="propFilter" placeholder="Filter elements...">
+      </div>
+
+      <div class="table-scroll-y">
+        <table>
+          <thead>
+            <tr>
+              <th>Atomic No.</th>
+              <th>Symbol</th>
+              <th>Name</th>
+              <th>Mass (u)</th>
+              <th>Category</th>
+              <th>State</th>
+              <th>Shells</th>
+            </tr>
+          </thead>
+          <tbody id="propBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <p><strong>ChemSpark — Chemistry Periodic Table Learning Website</strong></p>
+        <p>Shubhang Gupta · Enrollment No: BTTC26O1125 · Topic No: 45</p>
+        <p>Web Technology Lab (34261107) · MITS Gwalior (M.P.)</p>
+      </div>
+      <div>
+        <p><strong>Contact Us for Help</strong></p>
+        <ul>
+          <li><strong>Project &amp; Submission Help:</strong> shubhanggupta82@gmail.com</li>
+          <li><strong>Chemistry &amp; Quiz Doubts:</strong> chemhelp@chemspark.edu.in</li>
+          <li><strong>Technical &amp; XML Support:</strong> support@chemspark.edu.in</li>
+          <li><strong>Lab Helpdesk:</strong> Centre For CST, MITS Gwalior · Mon–Fri, 10:00 AM – 5:00 PM</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ChemSpark - Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-blue">
+  <header>
+    <div class="header-inner">
+      <h2>ChemSpark</h2>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="quiz.html" class="active">Quiz</a></li>
+          <li><a href="xml-data.html">XML Data</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </nav>
+      <a class="quiz-cta" href="quiz.html">Take Quiz</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner">
+      <div>
+        <h1>Chemical Families &amp; Chemistry Quiz</h1>
+        <p>Learn the main periodic table groups and test your knowledge with a 10-question quiz.</p>
+      </div>
+    </section>
+
+    <div class="flex-layout">
+      <section class="box" style="flex:2;">
+        <h3>Chemistry Quiz (10 Questions)</h3>
+        <br>
+        <form onsubmit="checkQuiz(event)">
+          <p><strong>1. Which chemical symbol represents Carbon?</strong></p>
+          <input type="radio" name="q1" value="Ca"> Ca &nbsp;
+          <input type="radio" name="q1" value="C"> C &nbsp;
+          <input type="radio" name="q1" value="Cr"> Cr
+          <br><br>
+
+          <p><strong>2. What is the atomic number of Sodium (Na)?</strong></p>
+          <input type="radio" name="q2" value="10"> 10 &nbsp;
+          <input type="radio" name="q2" value="11"> 11 &nbsp;
+          <input type="radio" name="q2" value="12"> 12
+          <br><br>
+
+          <p><strong>3. Which element is a liquid metal at room temperature?</strong></p>
+          <input type="radio" name="q3" value="Iron"> Iron (Fe) &nbsp;
+          <input type="radio" name="q3" value="Mercury"> Mercury (Hg) &nbsp;
+          <input type="radio" name="q3" value="Gold"> Gold (Au)
+          <br><br>
+
+          <p><strong>4. Helium, Neon, and Argon belong to which family?</strong></p>
+          <input type="radio" name="q4" value="Halogen"> Halogen &nbsp;
+          <input type="radio" name="q4" value="Noble Gas"> Noble Gas &nbsp;
+          <input type="radio" name="q4" value="Metal"> Metal
+          <br><br>
+
+          <p><strong>5. Which element has the highest electronegativity (3.98)?</strong></p>
+          <input type="radio" name="q5" value="Oxygen"> Oxygen &nbsp;
+          <input type="radio" name="q5" value="Fluorine"> Fluorine &nbsp;
+          <input type="radio" name="q5" value="Hydrogen"> Hydrogen
+          <br><br>
+
+          <p><strong>6. Which chemical symbol stands for Gold?</strong></p>
+          <input type="radio" name="q6" value="Ag"> Ag &nbsp;
+          <input type="radio" name="q6" value="Au"> Au &nbsp;
+          <input type="radio" name="q6" value="Gd"> Gd
+          <br><br>
+
+          <p><strong>7. What is the atomic number of Oxygen (O)?</strong></p>
+          <input type="radio" name="q7" value="6"> 6 &nbsp;
+          <input type="radio" name="q7" value="8"> 8 &nbsp;
+          <input type="radio" name="q7" value="16"> 16
+          <br><br>
+
+          <p><strong>8. Which metalloid is widely used in computer microchips?</strong></p>
+          <input type="radio" name="q8" value="Silicon"> Silicon (Si) &nbsp;
+          <input type="radio" name="q8" value="Sulfur"> Sulfur (S) &nbsp;
+          <input type="radio" name="q8" value="Sodium"> Sodium (Na)
+          <br><br>
+
+          <p><strong>9. Which gas makes up about 78% of Earth's atmosphere?</strong></p>
+          <input type="radio" name="q9" value="Oxygen"> Oxygen &nbsp;
+          <input type="radio" name="q9" value="Nitrogen"> Nitrogen &nbsp;
+          <input type="radio" name="q9" value="Argon"> Argon
+          <br><br>
+
+          <p><strong>10. Which element is the lightest and has atomic number 1?</strong></p>
+          <input type="radio" name="q10" value="Helium"> Helium (He) &nbsp;
+          <input type="radio" name="q10" value="Hydrogen"> Hydrogen (H) &nbsp;
+          <input type="radio" name="q10" value="Lithium"> Lithium (Li)
+          <br><br>
+
+          <button type="submit">Check Score</button>
+        </form>
+        <p id="quizScore" style="margin-top: 12px; color: #047857;"></p>
+      </section>
+
+      <section class="box" style="flex:1;">
+        <h3>Periodic Table Families</h3>
+        <ul style="margin-left: 18px; margin-top: 10px;">
+          <li><strong>Alkali Metals:</strong> Highly reactive Group 1 metals (Li, Na, K).</li>
+          <li><strong>Alkaline Earth Metals:</strong> Group 2 metals (Be, Mg, Ca).</li>
+          <li><strong>Transition Metals:</strong> Conductive d-block metals (Fe, Cu, Au).</li>
+          <li><strong>Post-Transition Metals:</strong> Soft p-block metals (Al, Sn, Pb).</li>
+          <li><strong>Metalloids:</strong> Semiconductors (B, Si, Ge).</li>
+          <li><strong>Reactive Nonmetals:</strong> Essential nonmetals (H, C, N, O).</li>
+          <li><strong>Halogens:</strong> Group 17 salt-formers (F, Cl, Br, I).</li>
+          <li><strong>Noble Gases:</strong> Inert Group 18 gases (He, Ne, Ar).</li>
+          <li><strong>Lanthanides:</strong> Period 6 rare-earth metals (La–Lu).</li>
+          <li><strong>Actinides:</strong> Period 7 radioactive metals (Ac–Lr).</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <p><strong>ChemSpark — Chemistry Periodic Table Learning Website</strong></p>
+        <p>Shubhang Gupta · Enrollment No: BTTC26O1125 · Topic No: 45</p>
+        <p>Web Technology Lab (34261107) · MITS Gwalior (M.P.)</p>
+      </div>
+      <div>
+        <p><strong>Contact Us for Help</strong></p>
+        <ul>
+          <li><strong>Project &amp; Submission Help:</strong> shubhanggupta82@gmail.com</li>
+          <li><strong>Chemistry &amp; Quiz Doubts:</strong> chemhelp@chemspark.edu.in</li>
+          <li><strong>Technical &amp; XML Support:</strong> support@chemspark.edu.in</li>
+          <li><strong>Lab Helpdesk:</strong> Centre For CST, MITS Gwalior · Mon–Fri, 10:00 AM – 5:00 PM</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

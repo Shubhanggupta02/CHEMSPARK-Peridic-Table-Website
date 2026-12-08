@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ChemSpark - Periodic Table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-blue">
+  <header>
+    <div class="header-inner">
+      <h2>ChemSpark</h2>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="xml-data.html">XML Data</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+      </nav>
+      <a class="quiz-cta" href="quiz.html">Take Quiz</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner">
+      <div>
+        <h1>Chemistry Periodic Table Learning Website</h1>
+        <p>By <strong>Shubhang Gupta</strong> · Enrollment No: <strong>BTTC26O1125</strong> · Topic No: <strong>45</strong></p>
+      </div>
+      <div class="theme-bar">
+        <strong>Theme:</strong>
+        <button type="button" id="btn-blue" class="theme-btn active-theme" onclick="changeTheme('blue')">
+          <span class="dot" style="background:#3730a3;"></span> Blue
+        </button>
+        <button type="button" id="btn-green" class="theme-btn" onclick="changeTheme('green')">
+          <span class="dot" style="background:#047857;"></span> Green
+        </button>
+        <button type="button" id="btn-red" class="theme-btn" onclick="changeTheme('red')">
+          <span class="dot" style="background:#f43f5e;"></span> Red
+        </button>
+      </div>
+    </section>
+
+    <section class="box">
+      <div class="controls">
+        <label for="searchBox"><strong>Search Element:</strong></label>
+        <input type="text" id="searchBox" placeholder="Name, symbol, or atomic no...">
+
+        <label for="catSelect"><strong>Category:</strong></label>
+        <select id="catSelect">
+          <option value="all">All Categories (118)</option>
+          <option value="Alkali Metals">Alkali Metals</option>
+          <option value="Alkaline Earth Metals">Alkaline Earth Metals</option>
+          <option value="Transition Metals">Transition Metals</option>
+          <option value="Post-Transition Metals">Post-Transition Metals</option>
+          <option value="Metalloids">Metalloids</option>
+          <option value="Reactive Nonmetals">Reactive Nonmetals</option>
+          <option value="Halogens">Halogens</option>
+          <option value="Noble Gases">Noble Gases</option>
+          <option value="Lanthanides">Lanthanides</option>
+          <option value="Actinides">Actinides</option>
+        </select>
+
+        <button type="button" onclick="resetTableFilters()">Reset</button>
+      </div>
+
+      <div class="flex-layout">
+        <div class="table-scroll">
+          <div id="grid" class="periodic-grid"></div>
+        </div>
+        <div id="details" class="details-box"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <p><strong>ChemSpark — Chemistry Periodic Table Learning Website</strong></p>
+        <p>Shubhang Gupta · Enrollment No: BTTC26O1125 · Topic No: 45</p>
+        <p>Web Technology Lab (34261107) · MITS Gwalior (M.P.)</p>
+      </div>
+      <div>
+        <p><strong>Contact Us for Help</strong></p>
+        <ul>
+          <li><strong>Project &amp; Submission Help:</strong> shubhanggupta82@gmail.com</li>
+          <li><strong>Chemistry &amp; Quiz Doubts:</strong> chemhelp@chemspark.edu.in</li>
+          <li><strong>Technical &amp; XML Support:</strong> support@chemspark.edu.in</li>
+          <li><strong>Lab Helpdesk:</strong> Centre For CST, MITS Gwalior · Mon–Fri, 10:00 AM – 5:00 PM</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

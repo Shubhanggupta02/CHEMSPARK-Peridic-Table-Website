@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<periodic_table author="Shubhang Gupta" enrollment="BTTC26O1125" topic="45">
+  <elements>
+    <element atomicNumber="1" symbol="H">
+      <name>Hydrogen</name>
+      <atomic_mass>1.008</atomic_mass>
+      <category>Nonmetal</category>
+    </element>
+    <element atomicNumber="2" symbol="He">
+      <name>Helium</name>
+      <atomic_mass>4.0026</atomic_mass>
+      <category>Noble Gas</category>
+    </element>
+    <element atomicNumber="6" symbol="C">
+      <name>Carbon</name>
+      <atomic_mass>12.011</atomic_mass>
+      <category>Nonmetal</category>
+    </element>
+    <element atomicNumber="8" symbol="O">
+      <name>Oxygen</name>
+      <atomic_mass>15.999</atomic_mass>
+      <category>Nonmetal</category>
+    </element>
+    <element atomicNumber="11" symbol="Na">
+      <name>Sodium</name>
+      <atomic_mass>22.990</atomic_mass>
+      <category>Alkali Metal</category>
+    </element>
+    <element atomicNumber="26" symbol="Fe">
+      <name>Iron</name>
+      <atomic_mass>55.845</atomic_mass>
+      <category>Transition Metal</category>
+    </element>
+  </elements>
+</periodic_table>
